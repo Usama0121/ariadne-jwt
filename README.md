@@ -258,3 +258,7 @@ run the following in root directory
 ~~~shell script
 python run_tests.py
 ~~~
+
+## Author
+
+Created by [Muhammad Usama](https://musamaaslam.com). I write about authentication, single sign-on and backend systems on [my blog](https://musamaaslam.com/blog).
